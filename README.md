@@ -14,11 +14,11 @@ x install serie
 
 ## Code insight
 
-Total: **14,261** lines of code across **59** files in the top 5 languages.
+Total: **14,461** lines of code across **59** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,359 | 138 | 1,839 | 34 |
+| Rust | 13,559 | 139 | 1,907 | 34 |
 | Json | 763 | 0 | 0 | 1 |
 | Toml | 139 | 1 | 11 | 6 |
 | Markdown | 0 | 797 | 377 | 18 |
@@ -31,50 +31,39 @@ Total: **14,261** lines of code across **59** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.11.0` (2026-11-19)
-- **Last commit**: 2026-11-27
+- **Latest**: `v0.11.1` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 2,213 · **Forks**: 72 · **Open issues**: 57 · **Contributors**: 16
+- **Stars**: 2,216 · **Forks**: 72 · **Open issues**: 57 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 140 · **Open PRs**: 8 · **Closed issues**: 41 · **Open issues**: 16 · **Commits**: 274
+- **Releases**: 38 · **Merged PRs**: 143 · **Open PRs**: 8 · **Closed issues**: 41 · **Open issues**: 16 · **Commits**: 279
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 15 | 1 | 1 | 1 | 19 |
-| last60d | 2026-09-30 | 6 | 29 | 1 | 3 | 1 | 42 |
-| 90d | 2026-08-31 | 8 | 42 | 2 | 3 | 2 | 54 |
-| last180d | 2026-06-02 | 10 | 46 | 2 | 3 | 3 | 61 |
-| 360d | 2025-12-04 | 19 | 84 | 5 | 7 | 7 | 122 |
-| last720d | 2024-12-09 | 31 | 111 | 8 | 24 | 12 | 219 |
+| 30d | 2026-10-31 | 3 | 17 | 1 | 1 | 1 | 22 |
+| last60d | 2026-10-01 | 6 | 32 | 1 | 3 | 1 | 40 |
+| 90d | 2026-09-01 | 9 | 45 | 2 | 3 | 2 | 54 |
+| last180d | 2026-06-03 | 11 | 49 | 2 | 3 | 3 | 66 |
+| 360d | 2025-12-05 | 20 | 87 | 5 | 7 | 7 | 124 |
+| last720d | 2024-12-10 | 32 | 114 | 8 | 24 | 12 | 224 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [serie-0.11.0-aarch64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.0/serie-0.11.0-aarch64-apple-darwin.tar.gz) | 1.3 MiB | `native/darwin/arm64` |
-| [serie-0.11.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.0/serie-0.11.0-aarch64-unknown-linux-gnu.tar.gz) | 1.6 MiB | `native/linux/arm64/glibc` |
-| [serie-0.11.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.0/serie-0.11.0-aarch64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/arm64/musl` |
-| [serie-0.11.0-x86_64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.0/serie-0.11.0-x86_64-apple-darwin.tar.gz) | 1.4 MiB | `native/darwin/x64` |
-| [serie-0.11.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.0/serie-0.11.0-x86_64-unknown-linux-gnu.tar.gz) | 1.7 MiB | `native/linux/x64/glibc` |
-| [serie-0.11.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.0/serie-0.11.0-x86_64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/x64/musl` |
-
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/serie). **7** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.11.0` | ✅ latest |
-| Homebrew | `0.11.0` | ✅ latest |
-| Nix unstable | `0.11.0` | ✅ latest |
-| Alpine edge | `0.10.1` | ⚠️ outdated |
+| [serie-0.11.1-aarch64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-apple-darwin.tar.gz) | 1.3 MiB | `native/darwin/arm64` |
+| [serie-0.11.1-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-unknown-linux-gnu.tar.gz) | 1.6 MiB | `native/linux/arm64/glibc` |
+| [serie-0.11.1-aarch64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/arm64/musl` |
+| [serie-0.11.1-x86_64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-apple-darwin.tar.gz) | 1.4 MiB | `native/darwin/x64` |
+| [serie-0.11.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-gnu.tar.gz) | 1.7 MiB | `native/linux/x64/glibc` |
+| [serie-0.11.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -85,4 +74,4 @@ Install metadata for serie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:08:51Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:00:33Z._
