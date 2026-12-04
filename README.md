@@ -37,22 +37,22 @@ Total: **14,461** lines of code across **59** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,218 · **Forks**: 72 · **Open issues**: 57 · **Contributors**: 16
+- **Stars**: 2,222 · **Forks**: 73 · **Open issues**: 58 · **Contributors**: 16
 
 ## Totals (cumulative)
 
-- **Releases**: 38 · **Merged PRs**: 143 · **Open PRs**: 8 · **Closed issues**: 41 · **Open issues**: 16 · **Commits**: 279
+- **Releases**: 38 · **Merged PRs**: 143 · **Open PRs**: 9 · **Closed issues**: 41 · **Open issues**: 17 · **Commits**: 279
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 3 | 16 | 1 | 1 | 1 | 22 |
-| last60d | 2026-10-03 | 6 | 31 | 1 | 2 | 1 | 40 |
-| 90d | 2026-09-03 | 9 | 43 | 2 | 3 | 2 | 54 |
-| last180d | 2026-06-05 | 11 | 49 | 2 | 3 | 3 | 66 |
-| 360d | 2025-12-07 | 19 | 85 | 5 | 7 | 7 | 124 |
-| last720d | 2024-12-12 | 32 | 114 | 8 | 24 | 12 | 224 |
+| 30d | 2026-11-04 | 3 | 16 | 2 | 1 | 2 | 22 |
+| last60d | 2026-10-05 | 6 | 30 | 2 | 2 | 2 | 40 |
+| 90d | 2026-09-05 | 9 | 41 | 2 | 3 | 3 | 54 |
+| last180d | 2026-06-07 | 11 | 49 | 3 | 3 | 4 | 66 |
+| 360d | 2025-12-09 | 19 | 85 | 6 | 7 | 8 | 124 |
+| last720d | 2024-12-14 | 32 | 114 | 9 | 24 | 13 | 224 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for serie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:41:34Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:15:42Z._
