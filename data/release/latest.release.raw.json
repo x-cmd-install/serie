@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1347130,
       "digest": "sha256:594aa04ab65a8f8e61c3f4f30147197274a2b78b1fd606706f56a96ea53c9790",
-      "download_count": 106,
+      "download_count": 123,
       "created_at": "2026-11-29T23:54:45Z",
       "updated_at": "2026-11-29T23:54:46Z",
       "browser_download_url": "https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1669016,
       "digest": "sha256:381d07e2a0bed3be6f36cb6143605d0be5131b0ff68603500d93d75c8f97efd4",
-      "download_count": 13,
+      "download_count": 20,
       "created_at": "2026-11-29T23:54:45Z",
       "updated_at": "2026-11-29T23:54:46Z",
       "browser_download_url": "https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1740174,
       "digest": "sha256:014fa421931a825278a471f393674f7d664726742873fabde51eb4b6e6257b15",
-      "download_count": 13,
+      "download_count": 20,
       "created_at": "2026-11-29T23:54:45Z",
       "updated_at": "2026-11-29T23:54:46Z",
       "browser_download_url": "https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-unknown-linux-musl.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1464598,
       "digest": "sha256:a57f14a3f41e3c1d462b7f28915f949d59755ab02b01e34656f2c76aeae69446",
-      "download_count": 15,
+      "download_count": 24,
       "created_at": "2026-11-29T23:54:45Z",
       "updated_at": "2026-11-29T23:54:46Z",
       "browser_download_url": "https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1753815,
       "digest": "sha256:760e17778fee819dcdc6ad1bf968fd905ab5ae389620e4b81e7249002682a173",
-      "download_count": 94,
+      "download_count": 117,
       "created_at": "2026-11-29T23:54:45Z",
       "updated_at": "2026-11-29T23:54:46Z",
       "browser_download_url": "https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1829360,
       "digest": "sha256:0b25d6727a2a43f6782a26262ed64f77c86356c3ad805c339451b570def55c86",
-      "download_count": 55,
+      "download_count": 67,
       "created_at": "2026-11-29T23:54:45Z",
       "updated_at": "2026-11-29T23:54:46Z",
       "browser_download_url": "https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-musl.tar.gz"
