@@ -37,7 +37,7 @@ Total: **14,461** lines of code across **59** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,231 · **Forks**: 74 · **Open issues**: 59 · **Contributors**: 16
+- **Stars**: 2,233 · **Forks**: 75 · **Open issues**: 59 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **14,461** lines of code across **59** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 3 | 14 | 1 | 1 | 2 | 19 |
-| last60d | 2026-10-11 | 5 | 22 | 2 | 2 | 3 | 28 |
-| 90d | 2026-09-11 | 8 | 40 | 2 | 3 | 4 | 53 |
-| last180d | 2026-06-13 | 11 | 49 | 3 | 3 | 5 | 66 |
-| 360d | 2025-12-15 | 18 | 85 | 6 | 7 | 9 | 123 |
-| last720d | 2024-12-20 | 32 | 114 | 9 | 24 | 14 | 224 |
+| 30d | 2026-11-11 | 2 | 14 | 1 | 1 | 2 | 19 |
+| last60d | 2026-10-12 | 5 | 20 | 2 | 2 | 3 | 28 |
+| 90d | 2026-09-12 | 8 | 40 | 2 | 3 | 4 | 53 |
+| last180d | 2026-06-14 | 11 | 49 | 3 | 3 | 5 | 66 |
+| 360d | 2025-12-16 | 18 | 85 | 6 | 7 | 9 | 123 |
+| last720d | 2024-12-21 | 32 | 114 | 9 | 24 | 14 | 224 |
 
 ## Release assets
 
@@ -65,17 +65,6 @@ Total: **14,461** lines of code across **59** files in the top 5 languages.
 | [serie-0.11.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-gnu.tar.gz) | 1.7 MiB | `native/linux/x64/glibc` |
 | [serie-0.11.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **24** distros on [repology.org](https://repology.org/project/serie). **12** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.11.1` | ✅ latest |
-| Homebrew | `0.11.1` | ✅ latest |
-| Nix unstable | `0.11.1` | ✅ latest |
-| Alpine edge | `0.11.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for serie lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `serie` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +74,4 @@ Install metadata for serie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:17:27Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:56:22Z._
