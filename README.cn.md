@@ -14,11 +14,11 @@ x install serie
 
 ## 代码洞察
 
-合计: **14,461** 行代码（覆盖前 5 种语言、共 **59** 个文件）。
+合计: **15,338** 行代码（覆盖前 5 种语言、共 **59** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 13,559 | 139 | 1,907 | 34 |
+| Rust | 14,436 | 172 | 2,141 | 34 |
 | Json | 763 | 0 | 0 | 1 |
 | Toml | 139 | 1 | 11 | 6 |
 | Markdown | 0 | 797 | 377 | 18 |
@@ -31,39 +31,39 @@ x install serie
 
 ## 发布
 
-- **最新版本**: `v0.11.1` (2026-11-29)
-- **最近提交**: 2026-12-12
+- **最新版本**: `v0.11.2` (2026-12-13)
+- **最近提交**: 2026-12-13
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 2,233 · **Fork**: 75 · **开放 issue**: 59 · **贡献者**: 16
+- **Star**: 2,235 · **Fork**: 75 · **开放 issue**: 59 · **贡献者**: 16
 
 ## 累计统计
 
-- **发布数**: 38 · **已合并 PR**: 143 · **开放 PR**: 9 · **已关闭 issue**: 41 · **开放 issue**: 18 · **提交数**: 280
+- **发布数**: 39 · **已合并 PR**: 144 · **开放 PR**: 9 · **已关闭 issue**: 41 · **开放 issue**: 18 · **提交数**: 282
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 14 | 1 | 1 | 2 | 20 |
-| last60d | 2026-10-13 | 4 | 20 | 2 | 2 | 3 | 29 |
-| 90d | 2026-09-13 | 8 | 40 | 2 | 3 | 4 | 54 |
-| last180d | 2026-06-15 | 11 | 49 | 3 | 3 | 5 | 67 |
-| 360d | 2025-12-17 | 18 | 85 | 6 | 7 | 9 | 124 |
-| last720d | 2024-12-22 | 32 | 114 | 9 | 24 | 14 | 225 |
+| 30d | 2026-11-13 | 3 | 15 | 1 | 1 | 2 | 11 |
+| last60d | 2026-10-14 | 5 | 21 | 2 | 2 | 3 | 31 |
+| 90d | 2026-09-14 | 9 | 41 | 2 | 3 | 3 | 54 |
+| last180d | 2026-06-16 | 12 | 50 | 3 | 3 | 5 | 69 |
+| 360d | 2025-12-18 | 19 | 86 | 6 | 7 | 9 | 123 |
+| last720d | 2024-12-23 | 33 | 115 | 9 | 24 | 14 | 227 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [serie-0.11.1-aarch64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-apple-darwin.tar.gz) | 1.3 MiB | `native/darwin/arm64` |
-| [serie-0.11.1-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-unknown-linux-gnu.tar.gz) | 1.6 MiB | `native/linux/arm64/glibc` |
-| [serie-0.11.1-aarch64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-aarch64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/arm64/musl` |
-| [serie-0.11.1-x86_64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-apple-darwin.tar.gz) | 1.4 MiB | `native/darwin/x64` |
-| [serie-0.11.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-gnu.tar.gz) | 1.7 MiB | `native/linux/x64/glibc` |
-| [serie-0.11.1-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.1/serie-0.11.1-x86_64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/x64/musl` |
+| [serie-0.11.2-aarch64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.2/serie-0.11.2-aarch64-apple-darwin.tar.gz) | 1.3 MiB | `native/darwin/arm64` |
+| [serie-0.11.2-aarch64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.2/serie-0.11.2-aarch64-unknown-linux-gnu.tar.gz) | 1.6 MiB | `native/linux/arm64/glibc` |
+| [serie-0.11.2-aarch64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.2/serie-0.11.2-aarch64-unknown-linux-musl.tar.gz) | 1.7 MiB | `native/linux/arm64/musl` |
+| [serie-0.11.2-x86_64-apple-darwin.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.2/serie-0.11.2-x86_64-apple-darwin.tar.gz) | 1.4 MiB | `native/darwin/x64` |
+| [serie-0.11.2-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.2/serie-0.11.2-x86_64-unknown-linux-gnu.tar.gz) | 1.7 MiB | `native/linux/x64/glibc` |
+| [serie-0.11.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.2/serie-0.11.2-x86_64-unknown-linux-musl.tar.gz) | 1.8 MiB | `native/linux/x64/musl` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ serie 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T14:43:04Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T13:12:07Z._
