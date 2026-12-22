@@ -47,12 +47,12 @@ Total: **15,340** lines of code across **59** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 7 | 1 | 1 | 2 | 11 |
-| last60d | 2026-10-22 | 6 | 21 | 2 | 3 | 3 | 29 |
-| 90d | 2026-09-22 | 10 | 38 | 2 | 4 | 3 | 52 |
-| last180d | 2026-06-24 | 13 | 51 | 3 | 4 | 5 | 71 |
-| 360d | 2025-12-26 | 20 | 86 | 6 | 8 | 9 | 122 |
-| last720d | 2024-12-31 | 34 | 116 | 9 | 23 | 14 | 229 |
+| 30d | 2026-11-22 | 3 | 7 | 1 | 1 | 2 | 11 |
+| last60d | 2026-10-23 | 6 | 21 | 2 | 3 | 3 | 29 |
+| 90d | 2026-09-23 | 9 | 38 | 2 | 4 | 3 | 52 |
+| last180d | 2026-06-25 | 13 | 51 | 3 | 4 | 5 | 71 |
+| 360d | 2025-12-27 | 20 | 86 | 6 | 8 | 9 | 122 |
+| last720d | 2025-01-01 | 34 | 116 | 9 | 23 | 14 | 229 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for serie lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:17:40Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:34:01Z._
