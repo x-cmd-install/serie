@@ -37,7 +37,7 @@ x install serie
 
 ## 流行度
 
-- **Star**: 2,245 · **Fork**: 77 · **开放 issue**: 60 · **贡献者**: 17
+- **Star**: 2,243 · **Fork**: 77 · **开放 issue**: 60 · **贡献者**: 17
 
 ## 累计统计
 
@@ -47,12 +47,12 @@ x install serie
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 7 | 1 | 1 | 2 | 11 |
-| last60d | 2026-10-23 | 6 | 21 | 2 | 3 | 3 | 29 |
-| 90d | 2026-09-23 | 9 | 38 | 2 | 4 | 3 | 52 |
-| last180d | 2026-06-25 | 13 | 51 | 3 | 4 | 5 | 71 |
-| 360d | 2025-12-27 | 20 | 86 | 6 | 8 | 9 | 122 |
-| last720d | 2025-01-01 | 34 | 116 | 9 | 23 | 14 | 229 |
+| 30d | 2026-11-23 | 3 | 7 | 1 | 1 | 2 | 11 |
+| last60d | 2026-10-24 | 6 | 21 | 2 | 2 | 3 | 29 |
+| 90d | 2026-09-24 | 9 | 38 | 2 | 4 | 3 | 52 |
+| last180d | 2026-06-26 | 13 | 51 | 3 | 4 | 5 | 71 |
+| 360d | 2025-12-28 | 20 | 85 | 6 | 8 | 9 | 122 |
+| last720d | 2025-01-02 | 33 | 116 | 9 | 23 | 14 | 223 |
 
 ## Release 资产
 
@@ -65,17 +65,6 @@ x install serie
 | [serie-0.11.3-x86_64-unknown-linux-gnu.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.3/serie-0.11.3-x86_64-unknown-linux-gnu.tar.gz) | 1.7 MiB | `native/linux/x64/glibc` |
 | [serie-0.11.3-x86_64-unknown-linux-musl.tar.gz](https://github.com/lusingander/serie/releases/download/v0.11.3/serie-0.11.3-x86_64-unknown-linux-musl.tar.gz) | 1.8 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/serie) 上共有 **24** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**16** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.11.3` | ✅ latest |
-| Homebrew | `0.11.3` | ✅ latest |
-| Nix unstable | `0.11.2` | ⚠️ outdated |
-| Alpine edge | `0.11.3` | ✅ latest |
-
 ## 改进这些数据
 
 serie 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `serie` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -85,4 +74,4 @@ serie 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T06:34:02Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:49:39Z._
